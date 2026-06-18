@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NexHire Elite</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<div class="logo">NexHire Elite</div>
+<nav>
+<a href="#">Home</a>
+<a href="#jobs">Jobs</a>
+<a href="#features">Features</a>
+<a href="#payment">Payment</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="overlay"></div>
+<div class="hero-content">
+<h1>Pakistan’s Premium Tech Hiring Platform</h1>
+<p>Launch computer jobs and receive verified paid applications from serious candidates.</p>
+<button onclick="scrollToJobs()">Explore Jobs</button>
+</div>
+</section>
+
+<section class="stats">
+<div class="card"><h2>15K+</h2><p>Applicants</p></div>
+<div class="card"><h2>2K+</h2><p>Companies</p></div>
+<div class="card"><h2>8K+</h2><p>Jobs Posted</p></div>
+</section>
+
+<section class="jobs" id="jobs">
+<h2>Featured Computer Jobs</h2>
+
+<div class="job-grid">
+
+<div class="job-card">
+<h3>Frontend Developer</h3>
+<p>Company: NovaTech</p>
+<p>Salary: Rs.120,000</p>
+<p>Location: Lahore</p>
+<button onclick="openApply('Frontend Developer')">Apply Now - Rs.10</button>
+</div>
+
+<div class="job-card">
+<h3>Graphic Designer</h3>
+<p>Company: Pixel Labs</p>
+<p>Salary: Rs.85,000</p>
+<p>Location: Islamabad</p>
+<button onclick="openApply('Graphic Designer')">Apply Now - Rs.10</button>
+</div>
+
+<div class="job-card">
+<h3>Data Entry Operator</h3>
+<p>Company: Alpha Digital</p>
+<p>Salary: Rs.55,000</p>
+<p>Location: Karachi</p>
+<button onclick="openApply('Data Entry Operator')">Apply Now - Rs.10</button>
+</div>
+
+</div>
+</section>
+
+<section class="features" id="features">
+<h2>Why NexHire Elite?</h2>
+
+<div class="feature-grid">
+<div class="feature-box">Premium UI Design</div>
+<div class="feature-box">EasyPaisa Integration</div>
+<div class="feature-box">Employer Dashboard</div>
+<div class="feature-box">Verified Applications</div>
+<div class="feature-box">Mobile Responsive</div>
+<div class="feature-box">Secure Platform</div>
+</div>
+</section>
+
+<section class="payment" id="payment">
+<h2>EasyPaisa Payment</h2>
+<div class="payment-box">
+<p>Send Rs.10 Application Fee To:</p>
+<h1>03224269181</h1>
+<p>Name: Muhammad Bilal</p>
+</div>
+</section>
+
+<div class="popup" id="popup">
+<div class="popup-content">
+<h2 id="jobTitle">Apply</h2>
+
+<input type="text" placeholder="Full Name">
+<input type="email" placeholder="Email Address">
+<input type="tel" placeholder="Phone Number">
+<input type="file">
+
+<div class="payment-info">
+<p>Pay Rs.10 via EasyPaisa</p>
+<h3>03224269181</h3>
+</div>
+
+<button onclick="submitApplication()">Submit Application</button>
+<button class="close-btn" onclick="closeApply()">Close</button>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 NexHire Elite — Premium Tech Hiring Platform</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
